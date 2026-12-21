@@ -1,0 +1,33 @@
+# Dart and Flutter build output and tooling
+.dart_tool/
+.packages
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# Editors and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local settings, signing keys, and secrets
+.env
+*.env
+*.jks
+*.keystore
+key.properties
+android/key.properties
+android/local.properties
+
+# Firebase configuration with project keys (setup steps are in the README)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Logs
+*.log
